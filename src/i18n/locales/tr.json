@@ -1,0 +1,25 @@
+{
+  "common": {
+    "appName": "Dijital Kütüphane",
+    "loading": "Yükleniyor...",
+    "save": "Kaydet",
+    "cancel": "İptal"
+  },
+  "tabs": {
+    "home": "Ana Sayfa",
+    "library": "Kütüphane",
+    "stats": "İstatistikler",
+    "discover": "Keşfet",
+    "profile": "Profil"
+  },
+  "settings": {
+    "language": "Dil",
+    "languageTr": "Türkçe",
+    "languageEn": "İngilizce"
+  },
+  "home": {
+    "welcome": "Hoş geldin",
+    "subtitle": "Okuma yolculuğuna devam et",
+    "startMessage": "Uygulamayı geliştirmeye başlamak için bu ekranı kullanabilirsin."
+  }
+}

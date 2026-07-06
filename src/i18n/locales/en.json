@@ -1,0 +1,25 @@
+{
+  "common": {
+    "appName": "Digital Library",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "tabs": {
+    "home": "Home",
+    "library": "Library",
+    "stats": "Stats",
+    "discover": "Discover",
+    "profile": "Profile"
+  },
+  "settings": {
+    "language": "Language",
+    "languageTr": "Turkish",
+    "languageEn": "English"
+  },
+  "home": {
+    "welcome": "Welcome",
+    "subtitle": "Continue your reading journey",
+    "startMessage": "You can use this screen to start building the app."
+  }
+}
