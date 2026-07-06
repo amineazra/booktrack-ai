@@ -3,7 +3,10 @@
     "appName": "Digital Library",
     "loading": "Loading...",
     "save": "Save",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "percent": "{{value}}%",
+    "pagesCount": "{{count}} pp",
+    "pageProgress": "p. {{current}} / {{total}}"
   },
   "tabs": {
     "home": "Home",
@@ -20,6 +23,30 @@
   "home": {
     "welcome": "Welcome",
     "subtitle": "Continue your reading journey",
-    "startMessage": "You can use this screen to start building the app."
+    "startMessage": "You can use this screen to start building the app.",
+    "greeting": "Good evening, {{name}}",
+    "readingSession": "Reading Session",
+    "startReading": "Start Reading",
+    "startReadingIcon": "▶",
+    "pause": "Pause",
+    "pauseIcon": "❚❚",
+    "stopIcon": "■",
+    "today": "Today",
+    "pagesRead": "Pages Read",
+    "minutesRead": "Minutes Read",
+    "pagesReadIcon": "📖",
+    "minutesReadIcon": "⏱",
+    "streakIcon": "🔥",
+    "streakCount": "{{count}} day streak",
+    "streakHint": "Keep it going — read today to continue",
+    "currentlyReading": "Currently Reading"
+  },
+  "library": {
+    "statusReading": "Currently Reading",
+    "statusToRead": "To Read",
+    "statusFinished": "Finished"
+  },
+  "discover": {
+    "whyRecommended": "Why recommended"
   }
 }

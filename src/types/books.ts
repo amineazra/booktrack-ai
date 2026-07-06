@@ -1,4 +1,4 @@
-export type BookStatus = 'want_to_read' | 'reading' | 'finished' | 'paused';
+export type BookStatus = 'reading' | 'toread' | 'finished' | 'want_to_read' | 'paused';
 
 export interface Book {
   id: string;
@@ -14,4 +14,28 @@ export interface LibraryBook extends Book {
   currentPage: number;
   addedAt: string;
   finishedAt?: string;
+}
+
+/** UI mock book shape aligned with Figma prototype */
+export interface BookListItem {
+  id: string;
+  title: string;
+  author: string;
+  pageCount: number;
+  currentPage: number;
+  coverColor: string;
+  spineColor: string;
+  status?: BookStatus;
+}
+
+export interface RecommendationItem {
+  id: string;
+  title: string;
+  author: string;
+  pageCount: number;
+  year: number;
+  rating: number;
+  coverColor: string;
+  spineColor: string;
+  reason: string;
 }

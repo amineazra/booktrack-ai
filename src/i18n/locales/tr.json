@@ -3,7 +3,10 @@
     "appName": "Dijital Kütüphane",
     "loading": "Yükleniyor...",
     "save": "Kaydet",
-    "cancel": "İptal"
+    "cancel": "İptal",
+    "percent": "%{{value}}",
+    "pagesCount": "{{count}} sayfa",
+    "pageProgress": "s. {{current}} / {{total}}"
   },
   "tabs": {
     "home": "Ana Sayfa",
@@ -20,6 +23,30 @@
   "home": {
     "welcome": "Hoş geldin",
     "subtitle": "Okuma yolculuğuna devam et",
-    "startMessage": "Uygulamayı geliştirmeye başlamak için bu ekranı kullanabilirsin."
+    "startMessage": "Uygulamayı geliştirmeye başlamak için bu ekranı kullanabilirsin.",
+    "greeting": "İyi akşamlar, {{name}}",
+    "readingSession": "Okuma Seansı",
+    "startReading": "Okumaya Başla",
+    "startReadingIcon": "▶",
+    "pause": "Duraklat",
+    "pauseIcon": "❚❚",
+    "stopIcon": "■",
+    "today": "Bugün",
+    "pagesRead": "Okunan Sayfa",
+    "minutesRead": "Okuma Dakikası",
+    "pagesReadIcon": "📖",
+    "minutesReadIcon": "⏱",
+    "streakIcon": "🔥",
+    "streakCount": "{{count}} günlük seri",
+    "streakHint": "Devam et — seriyi korumak için bugün oku",
+    "currentlyReading": "Şu An Okunan"
+  },
+  "library": {
+    "statusReading": "Okunuyor",
+    "statusToRead": "Okunacak",
+    "statusFinished": "Bitti"
+  },
+  "discover": {
+    "whyRecommended": "Neden önerildi"
   }
 }
