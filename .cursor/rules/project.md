@@ -38,3 +38,19 @@ Teknik kurallar:
 - Business logic component içine gömülmeyecek.
 - Supabase query'leri service dosyalarında tutulacak.
 - Tarih ve süre hesapları src/lib/dates.ts içinde tutulacak.
+
+Dil desteği:
+- Uygulama Türkçe ve İngilizce desteklemelidir.
+- Kullanıcıya görünen hiçbir metin hardcoded yazılmamalıdır.
+- Tüm UI metinleri src/i18n/locales/tr.json ve en.json üzerinden gelmelidir.
+- Componentlerde useTranslation kullanılmalıdır.
+- Database enum değerleri İngilizce kalmalıdır: want_to_read, reading, finished, dnf.
+- Enum değerlerinin kullanıcıya görünen karşılığı i18n üzerinden çevrilmelidir.
+- Kitap başlığı, yazar adı ve harici metadata çevrilmeye çalışılmamalıdır.
+- AI cevap dili ileride seçili uygulama diline göre ayarlanacaktır.
+
+Tasarım:
+- Figma prototipi görsel referans kabul edilecektir.
+- Pixel-perfect zorunlu değil ama renk, spacing, kart yapısı, tab yapısı ve genel his Figma’ya yakın olmalıdır.
+- Ortak tasarım değerleri src/lib/theme.ts içinde tutulmalıdır.
+- Reusable component sistemi bozulmamalıdır.
