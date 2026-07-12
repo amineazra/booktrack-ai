@@ -7,6 +7,7 @@ import { enUS, tr } from 'date-fns/locale';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { Button } from '@/components/ui/Button';
 import { PageUpdateModal } from '@/components/books/PageUpdateModal';
+import { ReadingTimerModal } from '@/components/timer/ReadingTimerModal';
 import { Card } from '@/components/ui/Card';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { SectionLabel } from '@/components/ui/SectionLabel';
@@ -53,6 +54,7 @@ export function BookDetailScreen({ navigation, route }: Props) {
   const locale = i18n.language === 'tr' ? tr : enUS;
   const [currentPage, setCurrentPage] = useState(book?.currentPage ?? 0);
   const [pageUpdateVisible, setPageUpdateVisible] = useState(false);
+  const [timerVisible, setTimerVisible] = useState(false);
 
   useEffect(() => {
     if (book) {
@@ -177,7 +179,7 @@ export function BookDetailScreen({ navigation, route }: Props) {
           <View style={styles.actions}>
             <Button
               label={t('bookDetail.startSession')}
-              onPress={handlePlaceholder}
+              onPress={() => setTimerVisible(true)}
               fullWidth
               size="lg"
             />
@@ -256,6 +258,15 @@ export function BookDetailScreen({ navigation, route }: Props) {
         totalPages={book.pageCount}
         onClose={() => setPageUpdateVisible(false)}
         onSave={setCurrentPage}
+      />
+
+      <ReadingTimerModal
+        visible={timerVisible}
+        bookTitle={book.title}
+        initialStartPage={currentPage}
+        totalPages={book.pageCount}
+        onClose={() => setTimerVisible(false)}
+        onSave={(payload) => setCurrentPage(payload.endPage)}
       />
     </SafeAreaView>
   );

@@ -270,6 +270,27 @@
       }
     }
   },
+  "readingTimer": {
+    "title": "Reading Session",
+    "bookLabel": "Book",
+    "elapsed": "Elapsed",
+    "startPage": "Start page",
+    "endPage": "End page",
+    "startPagePlaceholder": "0",
+    "endPagePlaceholder": "0",
+    "totalPages": "Total: {{count}} pp",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "finishAndSave": "Finish & Save",
+    "cancel": "Cancel",
+    "cardHint": "Tap the button to start a reading session.",
+    "errors": {
+      "startPageRequired": "Start page is required.",
+      "endPageRequired": "End page is required.",
+      "endBeforeStart": "End page cannot be less than start page."
+    }
+  },
   "placeholders": {
     "statsTitle": "Statistics",
     "statsMessage": "This screen is coming soon.",

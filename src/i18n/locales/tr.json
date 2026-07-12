@@ -270,6 +270,27 @@
       }
     }
   },
+  "readingTimer": {
+    "title": "Okuma Oturumu",
+    "bookLabel": "Kitap",
+    "elapsed": "Süre",
+    "startPage": "Başlangıç sayfası",
+    "endPage": "Bitiş sayfası",
+    "startPagePlaceholder": "0",
+    "endPagePlaceholder": "0",
+    "totalPages": "Toplam: {{count}} sayfa",
+    "start": "Başlat",
+    "pause": "Duraklat",
+    "resume": "Devam Et",
+    "finishAndSave": "Bitir ve Kaydet",
+    "cancel": "Vazgeç",
+    "cardHint": "Okuma oturumunu başlatmak için butona dokun.",
+    "errors": {
+      "startPageRequired": "Başlangıç sayfası gerekli.",
+      "endPageRequired": "Bitiş sayfası gerekli.",
+      "endBeforeStart": "Bitiş sayfası başlangıçtan küçük olamaz."
+    }
+  },
   "placeholders": {
     "statsTitle": "İstatistikler",
     "statsMessage": "Bu ekran yakında hazır olacak.",

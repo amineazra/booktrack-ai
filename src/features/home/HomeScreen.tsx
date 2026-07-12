@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
@@ -32,6 +33,26 @@ export function HomeScreen() {
   const navigation = useNavigation<NativeStackNavigationProp<MainStackParamList>>();
   const locale = i18n.language === 'tr' ? tr : enUS;
   const dateLabel = format(new Date(), 'EEEE, d MMMM', { locale }).toUpperCase();
+  const [todayStats, setTodayStats] = useState(MOCK_HOME_STATS);
+  const [activeCurrentPage, setActiveCurrentPage] = useState(
+    MOCK_ACTIVE_SESSION_BOOK.currentPage,
+  );
+
+  const handleSessionSaved = (payload: {
+    elapsedSeconds: number;
+    startPage: number;
+    endPage: number;
+  }) => {
+    const pagesRead = Math.max(0, payload.endPage - payload.startPage);
+    const minutesRead = Math.max(1, Math.ceil(payload.elapsedSeconds / 60));
+
+    setTodayStats((prev) => ({
+      ...prev,
+      pagesRead: prev.pagesRead + pagesRead,
+      minutesRead: prev.minutesRead + minutesRead,
+    }));
+    setActiveCurrentPage(payload.endPage);
+  };
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
@@ -46,20 +67,25 @@ export function HomeScreen() {
           </Text>
         </View>
 
-        <ReadingSessionCard bookTitle={MOCK_ACTIVE_SESSION_BOOK.title} />
+        <ReadingSessionCard
+          bookTitle={MOCK_ACTIVE_SESSION_BOOK.title}
+          currentPage={activeCurrentPage}
+          totalPages={MOCK_ACTIVE_SESSION_BOOK.pageCount}
+          onSessionSaved={handleSessionSaved}
+        />
 
         <View style={styles.section}>
           <SectionLabel label={t('home.today')} />
           <View style={styles.statsRow}>
             <StatCard
               label={t('home.pagesRead')}
-              value={String(MOCK_HOME_STATS.pagesRead)}
+              value={String(todayStats.pagesRead)}
               icon={<StatIcon glyph={t('home.pagesReadIcon')} />}
               compact
             />
             <StatCard
               label={t('home.minutesRead')}
-              value={String(MOCK_HOME_STATS.minutesRead)}
+              value={String(todayStats.minutesRead)}
               icon={<StatIcon glyph={t('home.minutesReadIcon')} />}
               compact
             />
