@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, View } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
 import { StatusBar } from 'expo-status-bar';
 import { initI18n } from './src/i18n';
-import { HomeScreen } from './src/features/home/HomeScreen';
+import { MainTabNavigator } from './src/navigation/MainTabNavigator';
 import { colors } from './src/lib/theme';
 
 function LoadingScreen() {
@@ -29,7 +30,9 @@ export default function App() {
 
   return (
     <>
-      <HomeScreen />
+      <NavigationContainer>
+        <MainTabNavigator />
+      </NavigationContainer>
       <StatusBar style="light" />
     </>
   );

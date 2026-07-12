@@ -13,12 +13,23 @@
     "library": "Library",
     "stats": "Stats",
     "discover": "Discover",
-    "profile": "Profile"
+    "profile": "Profile",
+    "homeIcon": "⌂",
+    "libraryIcon": "📚",
+    "statsIcon": "▦",
+    "discoverIcon": "◎",
+    "profileIcon": "◉"
   },
   "settings": {
     "language": "Language",
     "languageTr": "Turkish",
     "languageEn": "English"
+  },
+  "status": {
+    "reading": "Currently Reading",
+    "want_to_read": "To Read",
+    "finished": "Finished",
+    "dnf": "Did Not Finish"
   },
   "home": {
     "welcome": "Welcome",
@@ -42,11 +53,26 @@
     "currentlyReading": "Currently Reading"
   },
   "library": {
-    "statusReading": "Currently Reading",
-    "statusToRead": "To Read",
-    "statusFinished": "Finished"
+    "eyebrow": "Your Collection",
+    "title": "Library",
+    "bookCount": "{{count}} books",
+    "searchPlaceholder": "Search by title or author...",
+    "addBook": "Add book",
+    "addBookIcon": "+",
+    "emptyIcon": "📚",
+    "emptyTitle": "No books here yet",
+    "emptyDescription": "Try a different filter or add a new book.",
+    "emptyAction": "+ Add a book"
   },
   "discover": {
     "whyRecommended": "Why recommended"
+  },
+  "placeholders": {
+    "statsTitle": "Statistics",
+    "statsMessage": "This screen is coming soon.",
+    "discoverTitle": "Discover",
+    "discoverMessage": "This screen is coming soon.",
+    "profileTitle": "Profile",
+    "profileMessage": "This screen is coming soon."
   }
 }

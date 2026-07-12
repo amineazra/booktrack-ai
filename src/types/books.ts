@@ -1,4 +1,4 @@
-export type BookStatus = 'reading' | 'toread' | 'finished' | 'want_to_read' | 'paused';
+export type BookStatus = 'reading' | 'want_to_read' | 'finished' | 'dnf';
 
 export interface Book {
   id: string;

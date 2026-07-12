@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Card } from '@/components/ui/Card';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { colors, radius, sizes, spacing, typography } from '@/lib/theme';
-import type { BookListItem, BookStatus } from '@/types/books';
+import type { BookListItem } from '@/types/books';
 
 type CoverSize = 'sm' | 'md';
 
@@ -45,14 +45,6 @@ interface BookCardProps {
   compact?: boolean;
   metaVariant?: 'default' | 'pageProgress';
 }
-
-const STATUS_KEY: Record<BookStatus, string> = {
-  reading: 'library.statusReading',
-  toread: 'library.statusToRead',
-  finished: 'library.statusFinished',
-  want_to_read: 'library.statusToRead',
-  paused: 'library.statusReading',
-};
 
 export function BookCard({
   book,
@@ -98,7 +90,7 @@ export function BookCard({
           </Text>
           {showStatus && book.status ? (
             <View style={styles.statusBadge}>
-              <Text style={styles.statusText}>{t(STATUS_KEY[book.status])}</Text>
+              <Text style={styles.statusText}>{t(`status.${book.status}`)}</Text>
             </View>
           ) : null}
         </View>

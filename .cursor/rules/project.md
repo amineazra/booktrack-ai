@@ -54,3 +54,8 @@ Tasarım:
 - Pixel-perfect zorunlu değil ama renk, spacing, kart yapısı, tab yapısı ve genel his Figma’ya yakın olmalıdır.
 - Ortak tasarım değerleri src/lib/theme.ts içinde tutulmalıdır.
 - Reusable component sistemi bozulmamalıdır.
+Figma Make kodu sadece referans olarak kullanılacaktır.
+docs/figma-make içindeki kodlar doğrudan src içine kopyalanmayacaktır.
+Web componentleri React Native componentlerine dönüştürülecektir.
+className, CSS, Tailwind, div, button, input kullanılmayacaktır.
+Tüm kullanıcıya görünen metinler i18n üzerinden gelecektir.

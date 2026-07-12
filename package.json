@@ -16,6 +16,8 @@
     "expo-localization": "~17.0.9",
     "expo-router": "~6.0.24",
     "expo-status-bar": "~3.0.9",
+    "@react-navigation/bottom-tabs": "^7.4.2",
+    "@react-navigation/native": "^7.1.14",
     "i18next": "^25.10.10",
     "react": "19.1.0",
     "react-i18next": "^16.6.6",

@@ -13,12 +13,23 @@
     "library": "Kütüphane",
     "stats": "İstatistikler",
     "discover": "Keşfet",
-    "profile": "Profil"
+    "profile": "Profil",
+    "homeIcon": "⌂",
+    "libraryIcon": "📚",
+    "statsIcon": "▦",
+    "discoverIcon": "◎",
+    "profileIcon": "◉"
   },
   "settings": {
     "language": "Dil",
     "languageTr": "Türkçe",
     "languageEn": "İngilizce"
+  },
+  "status": {
+    "reading": "Okunuyor",
+    "want_to_read": "Okunacak",
+    "finished": "Bitti",
+    "dnf": "Bırakıldı"
   },
   "home": {
     "welcome": "Hoş geldin",
@@ -42,11 +53,26 @@
     "currentlyReading": "Şu An Okunan"
   },
   "library": {
-    "statusReading": "Okunuyor",
-    "statusToRead": "Okunacak",
-    "statusFinished": "Bitti"
+    "eyebrow": "Koleksiyonun",
+    "title": "Kütüphane",
+    "bookCount": "{{count}} kitap",
+    "searchPlaceholder": "Kitap veya yazar ara...",
+    "addBook": "Kitap ekle",
+    "addBookIcon": "+",
+    "emptyIcon": "📚",
+    "emptyTitle": "Bu rafta henüz kitap yok",
+    "emptyDescription": "Farklı bir filtre deneyin veya yeni bir kitap ekleyin.",
+    "emptyAction": "+ Kitap ekle"
   },
   "discover": {
     "whyRecommended": "Neden önerildi"
+  },
+  "placeholders": {
+    "statsTitle": "İstatistikler",
+    "statsMessage": "Bu ekran yakında hazır olacak.",
+    "discoverTitle": "Keşfet",
+    "discoverMessage": "Bu ekran yakında hazır olacak.",
+    "profileTitle": "Profil",
+    "profileMessage": "Bu ekran yakında hazır olacak."
   }
 }
