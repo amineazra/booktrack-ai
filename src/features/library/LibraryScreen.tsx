@@ -8,6 +8,8 @@ import {
   View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { useNavigation } from '@react-navigation/native';
+import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useTranslation } from 'react-i18next';
 import { BookCard } from '@/components/books/BookCard';
 import { Chip } from '@/components/ui/Chip';
@@ -21,9 +23,11 @@ import {
 } from '@/lib/mockLibraryData';
 import { colors, radius, spacing, typography } from '@/lib/theme';
 import type { BookListItem } from '@/types/books';
+import type { MainStackParamList } from '@/navigation/types';
 
 export function LibraryScreen() {
   const { t } = useTranslation();
+  const navigation = useNavigation<NativeStackNavigationProp<MainStackParamList>>();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<LibraryFilter>('reading');
 
@@ -46,7 +50,12 @@ export function LibraryScreen() {
   };
 
   const renderBook = ({ item }: { item: BookListItem }) => (
-    <BookCard book={item} coverSize="md" />
+    <BookCard
+      book={item}
+      coverSize="md"
+      showStatus
+      onPress={() => navigation.navigate('BookDetail', { bookId: item.id })}
+    />
   );
 
   return (

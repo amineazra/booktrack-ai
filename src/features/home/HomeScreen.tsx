@@ -1,5 +1,7 @@
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { useNavigation } from '@react-navigation/native';
+import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useTranslation } from 'react-i18next';
 import { format } from 'date-fns';
 import { enUS, tr } from 'date-fns/locale';
@@ -15,6 +17,7 @@ import {
   MOCK_USER,
 } from '@/lib/mockHomeData';
 import { colors, spacing, typography } from '@/lib/theme';
+import type { MainStackParamList } from '@/navigation/types';
 
 function StatIcon({ glyph }: { glyph: string }) {
   return (
@@ -26,6 +29,7 @@ function StatIcon({ glyph }: { glyph: string }) {
 
 export function HomeScreen() {
   const { t, i18n } = useTranslation();
+  const navigation = useNavigation<NativeStackNavigationProp<MainStackParamList>>();
   const locale = i18n.language === 'tr' ? tr : enUS;
   const dateLabel = format(new Date(), 'EEEE, d MMMM', { locale }).toUpperCase();
 
@@ -85,6 +89,7 @@ export function HomeScreen() {
               coverSize="sm"
               compact
               metaVariant="pageProgress"
+              onPress={() => navigation.navigate('BookDetail', { bookId: book.id })}
             />
           ))}
         </View>

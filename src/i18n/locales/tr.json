@@ -202,6 +202,33 @@
       "required": "Bu alan zorunludur"
     }
   },
+  "bookDetail": {
+    "back": "Geri",
+    "backIcon": "←",
+    "notFound": "Kitap bulunamadı.",
+    "progress": "İlerleme",
+    "pagesRead": "Okunan Sayfa",
+    "pagesRemaining": "Kalan Sayfa",
+    "pagesValue": "{{count}} sayfa",
+    "totalReadingTime": "Bu Kitapta Toplam Süre",
+    "avgPagesPerHour": "Ortalama Hız",
+    "avgPagesPerHourValue": "saatte {{count}} sayfa",
+    "durationHoursMinutes": "{{hours}} sa {{minutes}} dk",
+    "durationHours": "{{count}} sa",
+    "durationMinutes": "{{count}} dk",
+    "actions": "İşlemler",
+    "updatePage": "Sayfa Güncelle",
+    "startSession": "Okuma Oturumu Başlat",
+    "addManualSession": "Manuel Oturum Ekle",
+    "changeStatus": "Durumu Değiştir",
+    "markFinished": "Bitirdim",
+    "markDnf": "Yarım Bıraktım",
+    "removeFromLibrary": "Kütüphaneden Kaldır",
+    "sessionHistory": "Oturum Geçmişi",
+    "noSessions": "Henüz kayıtlı oturum yok.",
+    "sessionPages": "{{count}} sayfa",
+    "sessionDivider": "·"
+  },
   "placeholders": {
     "statsTitle": "İstatistikler",
     "statsMessage": "Bu ekran yakında hazır olacak.",

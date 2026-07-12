@@ -7,14 +7,9 @@ import { StatsScreen } from '@/features/stats/StatsScreen';
 import { DiscoverScreen } from '@/features/discover/DiscoverScreen';
 import { ProfileScreen } from '@/features/profile/ProfileScreen';
 import { colors, sizes, typography } from '@/lib/theme';
+import type { MainTabParamList } from '@/navigation/types';
 
-export type MainTabParamList = {
-  Home: undefined;
-  Library: undefined;
-  Stats: undefined;
-  Discover: undefined;
-  Profile: undefined;
-};
+export type { MainTabParamList };
 
 const Tab = createBottomTabNavigator<MainTabParamList>();
 

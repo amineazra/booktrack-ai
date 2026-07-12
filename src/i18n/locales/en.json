@@ -202,6 +202,33 @@
       "required": "This field is required"
     }
   },
+  "bookDetail": {
+    "back": "Back",
+    "backIcon": "←",
+    "notFound": "Book not found.",
+    "progress": "Progress",
+    "pagesRead": "Pages Read",
+    "pagesRemaining": "Pages Remaining",
+    "pagesValue": "{{count}} pp",
+    "totalReadingTime": "Total Time on This Book",
+    "avgPagesPerHour": "Average Pace",
+    "avgPagesPerHourValue": "{{count}} pp/hr",
+    "durationHoursMinutes": "{{hours}}h {{minutes}}m",
+    "durationHours": "{{count}}h",
+    "durationMinutes": "{{count}} min",
+    "actions": "Actions",
+    "updatePage": "Update Page",
+    "startSession": "Start Reading Session",
+    "addManualSession": "Add Manual Session",
+    "changeStatus": "Change Status",
+    "markFinished": "Mark Finished",
+    "markDnf": "Did Not Finish",
+    "removeFromLibrary": "Remove from Library",
+    "sessionHistory": "Session History",
+    "noSessions": "No sessions recorded yet.",
+    "sessionPages": "{{count}} pp",
+    "sessionDivider": "·"
+  },
   "placeholders": {
     "statsTitle": "Statistics",
     "statsMessage": "This screen is coming soon.",
