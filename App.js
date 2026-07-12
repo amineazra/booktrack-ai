@@ -3,7 +3,7 @@ import { ActivityIndicator, StyleSheet, View } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { StatusBar } from 'expo-status-bar';
 import { initI18n } from './src/i18n';
-import { MainTabNavigator } from './src/navigation/MainTabNavigator';
+import { RootNavigator } from './src/navigation/RootNavigator';
 import { colors } from './src/lib/theme';
 
 function LoadingScreen() {
@@ -31,7 +31,7 @@ export default function App() {
   return (
     <>
       <NavigationContainer>
-        <MainTabNavigator />
+        <RootNavigator />
       </NavigationContainer>
       <StatusBar style="light" />
     </>

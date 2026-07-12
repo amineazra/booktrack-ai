@@ -161,6 +161,47 @@
     },
     "logout": "Log Out"
   },
+  "auth": {
+    "welcome": {
+      "icon": "📖",
+      "eyebrow": "Your reading journey",
+      "description": "Track your books, build your reading habit, and grow in a privacy-first digital library.",
+      "login": "Log In",
+      "register": "Sign Up"
+    },
+    "login": {
+      "eyebrow": "Welcome back",
+      "title": "Log In",
+      "subtitle": "Sign in to your account and pick up where you left off.",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "submit": "Log In",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "registerLink": "Sign up"
+    },
+    "register": {
+      "eyebrow": "Fresh start",
+      "title": "Sign Up",
+      "subtitle": "Create your account to begin your reading journey.",
+      "displayName": "Display name",
+      "displayNamePlaceholder": "Your name or nickname",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "password": "Password",
+      "passwordPlaceholder": "At least 8 characters",
+      "passwordConfirm": "Confirm password",
+      "passwordConfirmPlaceholder": "Re-enter your password",
+      "submit": "Sign Up",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Log in"
+    },
+    "errors": {
+      "required": "This field is required"
+    }
+  },
   "placeholders": {
     "statsTitle": "Statistics",
     "statsMessage": "This screen is coming soon.",

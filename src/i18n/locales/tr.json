@@ -161,6 +161,47 @@
     },
     "logout": "Çıkış Yap"
   },
+  "auth": {
+    "welcome": {
+      "icon": "📖",
+      "eyebrow": "Okuma yolculuğun",
+      "description": "Kitaplarını takip et, okuma alışkanlığını geliştir ve gizliliğine önem veren bir dijital kütüphanede ilerle.",
+      "login": "Giriş Yap",
+      "register": "Kayıt Ol"
+    },
+    "login": {
+      "eyebrow": "Tekrar hoş geldin",
+      "title": "Giriş Yap",
+      "subtitle": "Hesabına giriş yap ve okumaya kaldığın yerden devam et.",
+      "email": "E-posta",
+      "emailPlaceholder": "ornek@email.com",
+      "password": "Şifre",
+      "passwordPlaceholder": "Şifrenizi girin",
+      "submit": "Giriş Yap",
+      "forgotPassword": "Şifremi unuttum",
+      "noAccount": "Hesabın yok mu?",
+      "registerLink": "Kayıt ol"
+    },
+    "register": {
+      "eyebrow": "Yeni başlangıç",
+      "title": "Kayıt Ol",
+      "subtitle": "Okuma yolculuğuna başlamak için hesabını oluştur.",
+      "displayName": "Görünen ad",
+      "displayNamePlaceholder": "Adınız veya takma adınız",
+      "email": "E-posta",
+      "emailPlaceholder": "ornek@email.com",
+      "password": "Şifre",
+      "passwordPlaceholder": "En az 8 karakter",
+      "passwordConfirm": "Şifre tekrar",
+      "passwordConfirmPlaceholder": "Şifrenizi tekrar girin",
+      "submit": "Kayıt Ol",
+      "hasAccount": "Zaten hesabın var mı?",
+      "loginLink": "Giriş yap"
+    },
+    "errors": {
+      "required": "Bu alan zorunludur"
+    }
+  },
   "placeholders": {
     "statsTitle": "İstatistikler",
     "statsMessage": "Bu ekran yakında hazır olacak.",
