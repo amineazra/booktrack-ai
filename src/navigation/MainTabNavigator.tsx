@@ -3,6 +3,7 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { useTranslation } from 'react-i18next';
 import { HomeScreen } from '@/features/home/HomeScreen';
 import { LibraryScreen } from '@/features/library/LibraryScreen';
+import { StatsScreen } from '@/features/stats/StatsScreen';
 import { PlaceholderScreen } from '@/features/common/PlaceholderScreen';
 import { colors, sizes, typography } from '@/lib/theme';
 
@@ -27,15 +28,6 @@ function TabIcon({ iconKey, color }: { iconKey: TabIconKey; color: string }) {
   const { t } = useTranslation();
 
   return <Text style={[styles.icon, { color }]}>{t(iconKey)}</Text>;
-}
-
-function StatsPlaceholderScreen() {
-  return (
-    <PlaceholderScreen
-      titleKey="placeholders.statsTitle"
-      messageKey="placeholders.statsMessage"
-    />
-  );
 }
 
 function DiscoverPlaceholderScreen() {
@@ -97,7 +89,7 @@ export function MainTabNavigator() {
       />
       <Tab.Screen
         name="Stats"
-        component={StatsPlaceholderScreen}
+        component={StatsScreen}
         options={{
           tabBarLabel: t('tabs.stats'),
           tabBarIcon: ({ color }) => <TabIcon iconKey="tabs.statsIcon" color={color} />,

@@ -8,14 +8,23 @@ interface StatCardProps {
   value: string;
   icon?: ReactNode;
   compact?: boolean;
+  centered?: boolean;
 }
 
-export function StatCard({ label, value, icon, compact = false }: StatCardProps) {
+export function StatCard({
+  label,
+  value,
+  icon,
+  compact = false,
+  centered = false,
+}: StatCardProps) {
   return (
-    <Card padded style={compact ? styles.compact : styles.default}>
+    <Card padded style={[compact ? styles.compact : styles.default, centered && styles.centered]}>
       {icon ? <View style={styles.iconWrap}>{icon}</View> : null}
-      <Text style={[styles.value, compact && styles.valueCompact]}>{value}</Text>
-      <Text style={styles.label}>{label}</Text>
+      <Text style={[styles.value, compact && styles.valueCompact, centered && styles.centeredText]}>
+        {value}
+      </Text>
+      <Text style={[styles.label, centered && styles.centeredText]}>{label}</Text>
     </Card>
   );
 }
@@ -28,6 +37,12 @@ const styles = StyleSheet.create({
   compact: {
     flex: 1,
     minWidth: '46%',
+  },
+  centered: {
+    alignItems: 'center',
+  },
+  centeredText: {
+    textAlign: 'center',
   },
   iconWrap: {
     width: 32,
