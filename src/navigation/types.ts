@@ -6,13 +6,19 @@ export type RootStackParamList = {
 };
 
 export type MainStackParamList = {
-  MainTabs: undefined;
+  MainTabs:
+    | {
+        screen?: keyof MainTabParamList;
+        params?: MainTabParamList[keyof MainTabParamList];
+      }
+    | undefined;
   BookDetail: { bookId: string };
+  AddBook: undefined;
 };
 
 export type MainTabParamList = {
   Home: undefined;
-  Library: undefined;
+  Library: { showAddSuccess?: boolean } | undefined;
   Stats: undefined;
   Discover: undefined;
   Profile: undefined;

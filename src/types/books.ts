@@ -1,5 +1,7 @@
 export type BookStatus = 'reading' | 'want_to_read' | 'finished' | 'dnf';
 
+export type BookFormat = 'physical' | 'ebook' | 'audiobook' | 'unknown';
+
 export interface Book {
   id: string;
   title: string;
@@ -38,4 +40,15 @@ export interface RecommendationItem {
   coverColor: string;
   spineColor: string;
   reason: string;
+}
+
+export interface BookSearchResult {
+  id: string;
+  title: string;
+  author: string;
+  year: number;
+  pageCount: number;
+  isbn?: string;
+  coverColor: string;
+  spineColor: string;
 }

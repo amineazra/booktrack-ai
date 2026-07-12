@@ -202,6 +202,32 @@
       "required": "This field is required"
     }
   },
+  "addBook": {
+    "back": "Back",
+    "backIcon": "←",
+    "eyebrow": "Add to collection",
+    "title": "Add Book",
+    "searchPlaceholder": "Search by title, author, or ISBN",
+    "searchResults": "Search Results",
+    "suggestedResults": "Suggested Books",
+    "noResults": "No books match your search.",
+    "resultMetaDivider": "·",
+    "addForm": "Add Form",
+    "readingStatus": "Reading Status",
+    "currentPage": "Current Page",
+    "currentPagePlaceholder": "0",
+    "format": "Format",
+    "formats": {
+      "physical": "Physical",
+      "ebook": "E-book",
+      "audiobook": "Audiobook",
+      "unknown": "Unknown"
+    },
+    "addToLibrary": "Add to Library",
+    "selectBookError": "Please select a book first.",
+    "successIcon": "✓",
+    "successMessage": "Book added to your library."
+  },
   "bookDetail": {
     "back": "Back",
     "backIcon": "←",

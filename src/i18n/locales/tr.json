@@ -202,6 +202,32 @@
       "required": "Bu alan zorunludur"
     }
   },
+  "addBook": {
+    "back": "Geri",
+    "backIcon": "←",
+    "eyebrow": "Koleksiyona ekle",
+    "title": "Kitap Ekle",
+    "searchPlaceholder": "Kitap adı, yazar veya ISBN ara",
+    "searchResults": "Arama Sonuçları",
+    "suggestedResults": "Önerilen Kitaplar",
+    "noResults": "Aramanızla eşleşen kitap bulunamadı.",
+    "resultMetaDivider": "·",
+    "addForm": "Ekleme Formu",
+    "readingStatus": "Okuma Durumu",
+    "currentPage": "Mevcut Sayfa",
+    "currentPagePlaceholder": "0",
+    "format": "Format",
+    "formats": {
+      "physical": "Basılı",
+      "ebook": "E-kitap",
+      "audiobook": "Sesli kitap",
+      "unknown": "Bilinmiyor"
+    },
+    "addToLibrary": "Kütüphaneme Ekle",
+    "selectBookError": "Lütfen önce bir kitap seçin.",
+    "successIcon": "✓",
+    "successMessage": "Kitap kütüphanene eklendi."
+  },
   "bookDetail": {
     "back": "Geri",
     "backIcon": "←",

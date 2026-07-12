@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useState, useEffect } from 'react';
 import {
   FlatList,
   Pressable,
@@ -8,7 +8,8 @@ import {
   View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useNavigation } from '@react-navigation/native';
+import { useNavigation, useRoute, type RouteProp, type CompositeNavigationProp } from '@react-navigation/native';
+import type { BottomTabNavigationProp } from '@react-navigation/bottom-tabs';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useTranslation } from 'react-i18next';
 import { BookCard } from '@/components/books/BookCard';
@@ -23,13 +24,22 @@ import {
 } from '@/lib/mockLibraryData';
 import { colors, radius, spacing, typography } from '@/lib/theme';
 import type { BookListItem } from '@/types/books';
-import type { MainStackParamList } from '@/navigation/types';
+import type { MainStackParamList, MainTabParamList } from '@/navigation/types';
+
+type LibraryRouteProp = RouteProp<MainTabParamList, 'Library'>;
+
+type LibraryNavigationProp = CompositeNavigationProp<
+  BottomTabNavigationProp<MainTabParamList, 'Library'>,
+  NativeStackNavigationProp<MainStackParamList>
+>;
 
 export function LibraryScreen() {
   const { t } = useTranslation();
-  const navigation = useNavigation<NativeStackNavigationProp<MainStackParamList>>();
+  const navigation = useNavigation<LibraryNavigationProp>();
+  const route = useRoute<LibraryRouteProp>();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<LibraryFilter>('reading');
+  const [showSuccess, setShowSuccess] = useState(false);
 
   const filteredBooks = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
@@ -45,8 +55,17 @@ export function LibraryScreen() {
     });
   }, [filter, query]);
 
+  useEffect(() => {
+    if (route.params?.showAddSuccess) {
+      setShowSuccess(true);
+      navigation.setParams({ showAddSuccess: undefined });
+      const timer = setTimeout(() => setShowSuccess(false), 3500);
+      return () => clearTimeout(timer);
+    }
+  }, [route.params?.showAddSuccess, navigation]);
+
   const handleAddBook = () => {
-    // Static UI placeholder — navigation will be wired later.
+    navigation.navigate('AddBook');
   };
 
   const renderBook = ({ item }: { item: BookListItem }) => (
@@ -60,6 +79,12 @@ export function LibraryScreen() {
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
+      {showSuccess ? (
+        <View style={styles.successBanner}>
+          <Text style={styles.successIcon}>{t('addBook.successIcon')}</Text>
+          <Text style={styles.successText}>{t('addBook.successMessage')}</Text>
+        </View>
+      ) : null}
       <View style={styles.header}>
         <View style={styles.headerText}>
           <SectionLabel label={t('library.eyebrow')} />
@@ -125,6 +150,28 @@ const styles = StyleSheet.create({
   safe: {
     flex: 1,
     backgroundColor: colors.background,
+  },
+  successBanner: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    marginHorizontal: spacing.screen,
+    marginTop: spacing.md,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
+    borderRadius: radius.lg,
+    backgroundColor: colors.primaryMuted,
+    borderWidth: 1,
+    borderColor: colors.primaryBorder,
+  },
+  successIcon: {
+    fontSize: typography.size.md,
+  },
+  successText: {
+    flex: 1,
+    fontSize: typography.size.sm,
+    color: colors.text,
+    fontWeight: typography.weight.medium,
   },
   header: {
     flexDirection: 'row',
