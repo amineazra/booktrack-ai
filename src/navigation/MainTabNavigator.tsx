@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { HomeScreen } from '@/features/home/HomeScreen';
 import { LibraryScreen } from '@/features/library/LibraryScreen';
 import { StatsScreen } from '@/features/stats/StatsScreen';
+import { DiscoverScreen } from '@/features/discover/DiscoverScreen';
 import { PlaceholderScreen } from '@/features/common/PlaceholderScreen';
 import { colors, sizes, typography } from '@/lib/theme';
 
@@ -28,15 +29,6 @@ function TabIcon({ iconKey, color }: { iconKey: TabIconKey; color: string }) {
   const { t } = useTranslation();
 
   return <Text style={[styles.icon, { color }]}>{t(iconKey)}</Text>;
-}
-
-function DiscoverPlaceholderScreen() {
-  return (
-    <PlaceholderScreen
-      titleKey="placeholders.discoverTitle"
-      messageKey="placeholders.discoverMessage"
-    />
-  );
 }
 
 function ProfilePlaceholderScreen() {
@@ -97,7 +89,7 @@ export function MainTabNavigator() {
       />
       <Tab.Screen
         name="Discover"
-        component={DiscoverPlaceholderScreen}
+        component={DiscoverScreen}
         options={{
           tabBarLabel: t('tabs.discover'),
           tabBarIcon: ({ color }) => <TabIcon iconKey="tabs.discoverIcon" color={color} />,

@@ -109,7 +109,31 @@
     "motivationBody": "Küçük günlük okumalar büyük ilerlemeye dönüşür. Bugün birkaç sayfa bile serini canlı tutar."
   },
   "discover": {
-    "whyRecommended": "Neden önerildi"
+    "eyebrow": "Yapay Zeka Keşfi",
+    "title": "Ne okumak istiyorsun?",
+    "description": "Okuma alışkanlıklarına göre kitap önerileri al. Bir istem yaz veya hızlı seçeneklerden birini kullan.",
+    "promptIcon": "✦",
+    "promptPlaceholder": "Örn. Karanlık akademi atmosferi, gizemli kampüs, entelektüel gerilim...",
+    "chips": {
+      "history": "Okuma geçmişime göre",
+      "similar": "Benzer kitap öner",
+      "genre": "Türe göre öner",
+      "trope": "Trope'a göre öner"
+    },
+    "chipPrompts": {
+      "history": "Okuma geçmişime göre bir sonraki kitabımı öner.",
+      "similar": "The Secret History okudum — benzer atmosferde kitaplar öner.",
+      "genre": "Karanlık akademi ve entelektüel gerilim türünde kitaplar öner.",
+      "trope": "Gizli topluluk ve kampüs gizemi trope'larına uygun kitaplar öner."
+    },
+    "suggestions": "Öneriler",
+    "whyRecommended": "Neden önerildi?",
+    "addToLibrary": "Kütüphaneme ekle",
+    "reasons": {
+      "secretHistory": "Babel ve Piranesi'ni bitirmiş olman, karanlık akademi ve yoğun atmosfer seven bir okuyucu olduğunu gösteriyor.",
+      "villains": "Shakespeare temalı kampüs draması ve entelektüel gerilim arayanlara uygun — The Secret History hayranları için güçlü bir eşleşme.",
+      "ninthHouse": "Yale'de gizli topluluklar, karanlık büyü ve akademik gerilim — okuma geçmişindeki fantastik öğelerle iyi örtüşüyor."
+    }
   },
   "placeholders": {
     "statsTitle": "İstatistikler",

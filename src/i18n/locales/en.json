@@ -109,7 +109,31 @@
     "motivationBody": "Small daily reads add up to big progress. Even a few pages today keeps your streak alive."
   },
   "discover": {
-    "whyRecommended": "Why recommended"
+    "eyebrow": "AI Discovery",
+    "title": "What do you want to read?",
+    "description": "Get book recommendations based on your reading habits. Type a prompt or pick a quick option.",
+    "promptIcon": "✦",
+    "promptPlaceholder": "e.g. Dark academia mood, secret campus mystery, intellectual tension...",
+    "chips": {
+      "history": "Based on my history",
+      "similar": "Recommend similar books",
+      "genre": "Recommend by genre",
+      "trope": "Recommend by trope"
+    },
+    "chipPrompts": {
+      "history": "Recommend my next book based on my reading history.",
+      "similar": "I finished The Secret History — suggest books with a similar atmosphere.",
+      "genre": "Recommend dark academia and literary thriller titles.",
+      "trope": "Suggest books with secret societies and campus mystery tropes."
+    },
+    "suggestions": "Suggestions",
+    "whyRecommended": "Why recommended",
+    "addToLibrary": "Add to library",
+    "reasons": {
+      "secretHistory": "Finishing Babel and Piranesi shows you enjoy dark academia with rich atmosphere.",
+      "villains": "A Shakespeare-infused campus drama with intellectual tension — a strong match for Secret History fans.",
+      "ninthHouse": "Secret societies, dark magic, and academic intrigue at Yale — aligns with the fantasy edges in your history."
+    }
   },
   "placeholders": {
     "statsTitle": "Statistics",
