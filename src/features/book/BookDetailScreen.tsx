@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View, Pressable } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
@@ -5,6 +6,7 @@ import { format, parseISO } from 'date-fns';
 import { enUS, tr } from 'date-fns/locale';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { Button } from '@/components/ui/Button';
+import { PageUpdateModal } from '@/components/books/PageUpdateModal';
 import { Card } from '@/components/ui/Card';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { SectionLabel } from '@/components/ui/SectionLabel';
@@ -49,6 +51,14 @@ export function BookDetailScreen({ navigation, route }: Props) {
   const book = findLibraryBookById(MOCK_LIBRARY_BOOKS, bookId);
   const stats = getBookDetailStats(bookId);
   const locale = i18n.language === 'tr' ? tr : enUS;
+  const [currentPage, setCurrentPage] = useState(book?.currentPage ?? 0);
+  const [pageUpdateVisible, setPageUpdateVisible] = useState(false);
+
+  useEffect(() => {
+    if (book) {
+      setCurrentPage(book.currentPage);
+    }
+  }, [bookId, book?.currentPage]);
 
   if (!book) {
     return (
@@ -65,10 +75,10 @@ export function BookDetailScreen({ navigation, route }: Props) {
     );
   }
 
-  const pagesRead = book.currentPage;
-  const pagesRemaining = Math.max(0, book.pageCount - book.currentPage);
+  const pagesRead = currentPage;
+  const pagesRemaining = Math.max(0, book.pageCount - currentPage);
   const pct =
-    book.pageCount > 0 ? Math.round((book.currentPage / book.pageCount) * 100) : 0;
+    book.pageCount > 0 ? Math.round((currentPage / book.pageCount) * 100) : 0;
   const initials = book.title
     .split(' ')
     .slice(0, 3)
@@ -131,11 +141,11 @@ export function BookDetailScreen({ navigation, route }: Props) {
           </View>
           <Text style={styles.pageCount}>
             {t('common.pageProgress', {
-              current: book.currentPage,
+              current: currentPage,
               total: book.pageCount,
             })}
           </Text>
-          <ProgressBar value={book.currentPage} max={book.pageCount} height={6} />
+          <ProgressBar value={currentPage} max={book.pageCount} height={6} />
           <View style={styles.progressStats}>
             <StatItem
               label={t('bookDetail.pagesRead')}
@@ -173,7 +183,7 @@ export function BookDetailScreen({ navigation, route }: Props) {
             />
             <Button
               label={t('bookDetail.updatePage')}
-              onPress={handlePlaceholder}
+              onPress={() => setPageUpdateVisible(true)}
               variant="secondary"
               fullWidth
             />
@@ -239,6 +249,14 @@ export function BookDetailScreen({ navigation, route }: Props) {
           )}
         </View>
       </ScrollView>
+
+      <PageUpdateModal
+        visible={pageUpdateVisible}
+        currentPage={currentPage}
+        totalPages={book.pageCount}
+        onClose={() => setPageUpdateVisible(false)}
+        onSave={setCurrentPage}
+      />
     </SafeAreaView>
   );
 }

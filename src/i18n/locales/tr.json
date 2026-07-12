@@ -253,7 +253,22 @@
     "sessionHistory": "Oturum Geçmişi",
     "noSessions": "Henüz kayıtlı oturum yok.",
     "sessionPages": "{{count}} sayfa",
-    "sessionDivider": "·"
+    "sessionDivider": "·",
+    "pageUpdate": {
+      "title": "Sayfa Güncelle",
+      "currentPage": "Mevcut sayfa",
+      "newPage": "Yeni sayfa",
+      "newPagePlaceholder": "Sayfa numarası",
+      "totalPages": "Toplam sayfa",
+      "totalPagesValue": "{{count}} sayfa",
+      "save": "Kaydet",
+      "cancel": "Vazgeç",
+      "errors": {
+        "required": "Geçerli bir sayfa numarası girin.",
+        "negative": "Sayfa negatif olamaz.",
+        "exceedsTotal": "Sayfa toplam sayfayı aşamaz."
+      }
+    }
   },
   "placeholders": {
     "statsTitle": "İstatistikler",

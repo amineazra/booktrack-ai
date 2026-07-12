@@ -253,7 +253,22 @@
     "sessionHistory": "Session History",
     "noSessions": "No sessions recorded yet.",
     "sessionPages": "{{count}} pp",
-    "sessionDivider": "·"
+    "sessionDivider": "·",
+    "pageUpdate": {
+      "title": "Update Page",
+      "currentPage": "Current page",
+      "newPage": "New page",
+      "newPagePlaceholder": "Page number",
+      "totalPages": "Total pages",
+      "totalPagesValue": "{{count}} pp",
+      "save": "Save",
+      "cancel": "Cancel",
+      "errors": {
+        "required": "Enter a valid page number.",
+        "negative": "Page cannot be negative.",
+        "exceedsTotal": "Page cannot exceed the total page count."
+      }
+    }
   },
   "placeholders": {
     "statsTitle": "Statistics",
