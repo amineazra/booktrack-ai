@@ -5,7 +5,7 @@ import { HomeScreen } from '@/features/home/HomeScreen';
 import { LibraryScreen } from '@/features/library/LibraryScreen';
 import { StatsScreen } from '@/features/stats/StatsScreen';
 import { DiscoverScreen } from '@/features/discover/DiscoverScreen';
-import { PlaceholderScreen } from '@/features/common/PlaceholderScreen';
+import { ProfileScreen } from '@/features/profile/ProfileScreen';
 import { colors, sizes, typography } from '@/lib/theme';
 
 export type MainTabParamList = {
@@ -29,15 +29,6 @@ function TabIcon({ iconKey, color }: { iconKey: TabIconKey; color: string }) {
   const { t } = useTranslation();
 
   return <Text style={[styles.icon, { color }]}>{t(iconKey)}</Text>;
-}
-
-function ProfilePlaceholderScreen() {
-  return (
-    <PlaceholderScreen
-      titleKey="placeholders.profileTitle"
-      messageKey="placeholders.profileMessage"
-    />
-  );
 }
 
 export function MainTabNavigator() {
@@ -97,7 +88,7 @@ export function MainTabNavigator() {
       />
       <Tab.Screen
         name="Profile"
-        component={ProfilePlaceholderScreen}
+        component={ProfileScreen}
         options={{
           tabBarLabel: t('tabs.profile'),
           tabBarIcon: ({ color }) => <TabIcon iconKey="tabs.profileIcon" color={color} />,

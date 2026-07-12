@@ -135,6 +135,32 @@
       "ninthHouse": "Yale'de gizli topluluklar, karanlık büyü ve akademik gerilim — okuma geçmişindeki fantastik öğelerle iyi örtüşüyor."
     }
   },
+  "profile": {
+    "eyebrow": "Hesabın",
+    "title": "Profil",
+    "memberSince": "{{year}}'den beri okuyucu",
+    "readingSummary": "{{books}} kitap · {{hours}} sa okuma",
+    "readingStats": "Okuma İstatistikleri",
+    "currentStreak": "Günlük Seri",
+    "libraryBooks": "Kütüphanedeki Kitap",
+    "weekPages": "Bu Hafta Sayfa",
+    "weekReadingTime": "Bu Hafta Süre",
+    "monthPages": "Bu Ay Sayfa",
+    "monthReadingTime": "Bu Ay Süre",
+    "language": "Uygulama Dili",
+    "languageHint": "Tercih ettiğin dili seç",
+    "privacyIcon": "🔒",
+    "privacyTitle": "Gizlilik Öncelikli",
+    "privacyBody": "Okuma verilerin yalnızca cihazında tutulur. Hiçbir veri üçüncü taraflarla paylaşılmaz.",
+    "settings": "Ayarlar",
+    "settingsChevron": "›",
+    "settingsItems": {
+      "notifications": "Bildirimler",
+      "export": "Verileri Dışa Aktar",
+      "about": "Uygulama Hakkında"
+    },
+    "logout": "Çıkış Yap"
+  },
   "placeholders": {
     "statsTitle": "İstatistikler",
     "statsMessage": "Bu ekran yakında hazır olacak.",

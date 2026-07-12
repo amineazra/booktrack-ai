@@ -135,6 +135,32 @@
       "ninthHouse": "Secret societies, dark magic, and academic intrigue at Yale — aligns with the fantasy edges in your history."
     }
   },
+  "profile": {
+    "eyebrow": "Your Account",
+    "title": "Profile",
+    "memberSince": "Reader since {{year}}",
+    "readingSummary": "{{books}} books · {{hours}}h read",
+    "readingStats": "Reading Statistics",
+    "currentStreak": "Daily Streak",
+    "libraryBooks": "Books in Library",
+    "weekPages": "Pages This Week",
+    "weekReadingTime": "Time This Week",
+    "monthPages": "Pages This Month",
+    "monthReadingTime": "Time This Month",
+    "language": "App Language",
+    "languageHint": "Choose your preferred language",
+    "privacyIcon": "🔒",
+    "privacyTitle": "Privacy First",
+    "privacyBody": "Your reading data stays on your device. Nothing is shared with third parties.",
+    "settings": "Settings",
+    "settingsChevron": "›",
+    "settingsItems": {
+      "notifications": "Notifications",
+      "export": "Export Data",
+      "about": "About the App"
+    },
+    "logout": "Log Out"
+  },
   "placeholders": {
     "statsTitle": "Statistics",
     "statsMessage": "This screen is coming soon.",
