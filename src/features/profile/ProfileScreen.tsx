@@ -179,7 +179,7 @@ export function ProfileScreen() {
             <View style={styles.divider} />
             <StatRow
               label={t('stats.favoriteGenre')}
-              value={MOCK_STATS_SUMMARY.favoriteGenre}
+              value={t(MOCK_STATS_SUMMARY.favoriteGenreKey)}
             />
           </Card>
         </View>

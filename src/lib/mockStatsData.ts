@@ -18,7 +18,7 @@ export const MOCK_STATS_SUMMARY = {
   avgPacePagesPerHour: 38,
   booksThisYear: 8,
   yearlyGoal: 24,
-  favoriteGenre: 'Dark Academia',
+  favoriteGenreKey: 'stats.favoriteGenreValue',
 };
 
 export const MOCK_WEEKLY_CHART: WeeklyChartPoint[] = [

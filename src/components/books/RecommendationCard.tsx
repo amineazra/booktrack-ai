@@ -45,7 +45,7 @@ export function RecommendationCard({ recommendation }: RecommendationCardProps) 
           </Text>
           <View style={styles.metaRow}>
             <View style={styles.ratingRow}>
-              <Text style={styles.ratingStar}>★</Text>
+              <Text style={styles.ratingStar}>{t('common.ratingStar')}</Text>
               <Text style={styles.rating}>{recommendation.rating}</Text>
             </View>
             <Text style={styles.meta}>

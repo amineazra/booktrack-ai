@@ -6,7 +6,8 @@
     "cancel": "Cancel",
     "percent": "{{value}}%",
     "pagesCount": "{{count}} pp",
-    "pageProgress": "p. {{current}} / {{total}}"
+    "pageProgress": "p. {{current}} / {{total}}",
+    "ratingStar": "★"
   },
   "tabs": {
     "home": "Home",
@@ -104,6 +105,7 @@
     "booksThisYear": "Books This Year",
     "booksProgress": "{{current}} / {{goal}}",
     "favoriteGenre": "Favourite Genre",
+    "favoriteGenreValue": "Dark Academia",
     "motivationEyebrow": "Motivation",
     "motivationTitle": "Every page counts",
     "motivationBody": "Small daily reads add up to big progress. Even a few pages today keeps your streak alive."

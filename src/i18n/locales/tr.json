@@ -6,7 +6,8 @@
     "cancel": "İptal",
     "percent": "%{{value}}",
     "pagesCount": "{{count}} sayfa",
-    "pageProgress": "s. {{current}} / {{total}}"
+    "pageProgress": "s. {{current}} / {{total}}",
+    "ratingStar": "★"
   },
   "tabs": {
     "home": "Ana Sayfa",
@@ -104,6 +105,7 @@
     "booksThisYear": "Bu Yıl Okunan",
     "booksProgress": "{{current}} / {{goal}}",
     "favoriteGenre": "Favori Tür",
+    "favoriteGenreValue": "Karanlık Akademi",
     "motivationEyebrow": "Motivasyon",
     "motivationTitle": "Her sayfa bir adım",
     "motivationBody": "Küçük günlük okumalar büyük ilerlemeye dönüşür. Bugün birkaç sayfa bile serini canlı tutar."

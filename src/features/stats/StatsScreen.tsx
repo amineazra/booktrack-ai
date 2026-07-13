@@ -181,7 +181,7 @@ export function StatsScreen() {
             <View style={styles.divider} />
             <View style={styles.genreRow}>
               <Text style={styles.statRowLabel}>{t('stats.favoriteGenre')}</Text>
-              <Chip label={MOCK_STATS_SUMMARY.favoriteGenre} />
+              <Chip label={t(MOCK_STATS_SUMMARY.favoriteGenreKey)} />
             </View>
           </Card>
         </View>
